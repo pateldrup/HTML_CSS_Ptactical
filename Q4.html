@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Image</title>
+</head>
+<body>
+
+<button id="toggleBtn">Hide Image</button>
+<br><br>
+
+<img id="myImg" src="https://cdn.pixabay.com/photo/2016/11/21/06/53/beautiful-natural-image-1844362_1280.jpg" width="850">
+
+<script>
+    const img = document.getElementById("myImg");
+    const btn = document.getElementById("toggleBtn");
+
+    btn.addEventListener("click", function() {
+        if (img.style.display === "none") {
+                
+           }  else {
+            img.style.display = "none";
+            btn.textContent = "Show Image"; 
+        }
+           
+        });
+
+</script>
+
+</body>
+</html>
